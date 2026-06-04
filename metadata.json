@@ -1,0 +1,6 @@
+{
+  "name": "Pack Inspire V2",
+  "description": "Landing page de alta conversão para o Pack Inspire V2, completo com planilhas, guias, manuais e cronograma interativo de casamento totalmente responsivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
